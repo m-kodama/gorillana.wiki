@@ -9,8 +9,8 @@ Welcome to the gorillana wiki!
   - X: issue番号
   - hoge-hoge: 追加する機能が分かるブランチ名（ケバブケース）
 
-
-### issueテンプレート
+---
+## issueテンプレート
 ```
 ### issueクローズ条件  // issueをクローズするための条件を箇条書きで書く
 - AをするとBができるようになる
